@@ -77,3 +77,33 @@ function deleteFile(name) {
   console.log("Deleted " + name);
 }
 
+function listFiles() {
+  const names = fs.readdirSync(filesFolder);
+  if (names.length === 0) {
+    console.log("The files folder is empty.");
+    return;
+  }
+  for (let i = 0; i < names.length; i++) {
+    const fullPath = path.join(filesFolder, names[i]);
+    console.log("Full path: " + fullPath);
+    console.log("File name: " + path.basename(fullPath));
+    console.log("Extension: " + path.extname(fullPath));
+    console.log("Contents : " + fs.readFileSync(fullPath, "utf8"));
+    console.log("------------------------------");
+  }
+}
+
+if (command === "create") {
+  createFile(fileName, text);
+} else if (command === "read") {
+  readTextFile(fileName);
+} else if (command === "update") {
+  updateFile(fileName, text);
+} else if (command === "delete") {
+  deleteFile(fileName);
+} else if (command === "list") {
+  listFiles();
+} else {
+  console.log("Commands: create, read, update, delete, list");
+  console.log('Example: node index.js create notes.txt "Hello"');
+}
