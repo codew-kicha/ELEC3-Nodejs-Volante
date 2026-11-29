@@ -4,7 +4,7 @@
 // Date: November 29, 2026
 
 
-function add(a, b) {                 s
+function add(a, b) {                 
   return a + b;                      
 }
 
