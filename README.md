@@ -61,3 +61,20 @@ The `node_modules` folder is not included in this repository. Running `npm insta
 ![N3 delete](set-1/n3-file-manager/screenshots/n3_delete.png)
 ![N3 list](set-1/n3-file-manager/screenshots/n3_list.png)
 ![N3 errors](set-1/n3-file-manager/screenshots/n3_errors.png)
+
+### N4: Basic HTTP Server
+![N4 home](set-2/n4-server/screenshots/n4_home.png)
+![N4 about](set-2/n4-server/screenshots/n4_about.png)
+![N4 contact](set-2/n4-server/screenshots/n4_contact.png)
+![N4 404](set-2/n4-server/screenshots/n4_404.png)
+
+### N5: REST-style API
+![N5 get all](set-2/n5-api/screenshots/n5_get_all.png)
+
+### N6: Middleware and API Testing
+![N6 get all](set-2/n6-middleware/screenshots/n6_get_all.png)
+![N6 get one](set-2/n6-middleware/screenshots/n6_get_one.png)
+![N6 post](set-2/n6-middleware/screenshots/n6_post.png)
+![N6 put](set-2/n6-middleware/screenshots/n6_put.png)
+![N6 delete](set-2/n6-middleware/screenshots/n6_delete.png)
+![N6 logger output](set-2/n6-middleware/screenshots/n6_logger.png)
